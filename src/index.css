@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #520C17;
+  color: #000000;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #3A0710;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E6C65A;
+}
+
+.bg-wine-pattern {
+  background-color: #520C17;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(133, 23, 43, 0.4) 0%, transparent 65%),
+    radial-gradient(circle at 100% 100%, rgba(58, 7, 16, 0.8) 0%, transparent 50%);
+}
+
+.card-cream {
+  background-color: #FAF5EF;
+  color: #000000;
+  border: 1px solid #DBC9B5;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+}
+
+.card-cream-hover:hover {
+  border-color: #D4AF37;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px -5px rgba(0, 0, 0, 0.6), 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.leather-emboss {
+  background: linear-gradient(145deg, #6B340B 0%, #4A2204 100%);
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.6), inset -2px -2px 5px rgba(255, 255, 255, 0.1);
+}
+
+.text-emboss {
+  color: #2A1201;
+  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.2), -1px -1px 1px rgba(0, 0, 0, 0.8);
+}
